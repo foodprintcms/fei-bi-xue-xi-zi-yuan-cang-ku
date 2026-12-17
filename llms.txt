@@ -1,12 +1,20 @@
 # 飛比學習資源倉庫
 
-英文 YouTube 學習頻道倉庫，共 20 個頻道、25 條已收藏影片。互動版有頻道／打星／想學／唔Like紀錄／喜好條件分頁、搜尋、類別篩選、排序，每條片有移除、錄入、打星、唔Like、想學掣。
+YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體都得），共 20 個頻道、41 條已收藏影片。互動版有頻道／打星／想學／唔Like紀錄／喜好條件分頁、搜尋、類別篩選、排序，每條片有移除、錄入、打星、唔Like、想學掣。
 
 ## 目錄
 
 - https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/index.html
 - https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/index.md
 - https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/llms.txt
+
+## 分類索引（先揀分類）
+
+- Agent 信任、身份、evals（4 個頻道、15 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agent-trust-evals.md
+- Agentic coding（4 個頻道、6 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agentic-coding.md
+- 平台第一手（4 個頻道、16 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/platforms-first-hand.md
+- Use case 同生意（4 個頻道、0 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/use-cases-business.md
+- 底層同廣角（4 個頻道、4 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/foundations-wide-angle.md
 
 ## 頻道
 
@@ -26,9 +34,9 @@
 - Cole Medin Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/7.md
 - Theo – t3.gg（Agentic coding，@t3dotgg，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/8.html
 - Theo – t3.gg Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/8.md
-- Anthropic（平台第一手，@anthropic-ai，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/9.html
+- Anthropic（平台第一手，@anthropic-ai，已收藏 8 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/9.html
 - Anthropic Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/9.md
-- Google for Developers（平台第一手，@GoogleDevelopers，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/10.html
+- Google for Developers（平台第一手，@GoogleDevelopers，已收藏 8 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/10.html
 - Google for Developers Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/10.md
 - AWS Developers（平台第一手，@awsdevelopers，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/11.html
 - AWS Developers Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/11.md
@@ -53,6 +61,22 @@
 
 ## 已收藏影片
 
+- How to build AI agents with memory（Google for Developers）：https://www.youtube.com/watch?v=sMtrelDNxIc
+- Build a Browser Use Agent with ADK and Selenium（Google for Developers）：https://www.youtube.com/watch?v=hPzjkQFV5yI
+- How to secure your AI Agents: A Technical Deep-dive（Google for Developers）：https://www.youtube.com/watch?v=jZXvqEqJT7o
+- Vibe coding and context engineering with ADK（Google for Developers）：https://www.youtube.com/watch?v=a7nJeXk6VxU
+- A2A and MCP explained: with ADK（Google for Developers）：https://www.youtube.com/watch?v=W3h_-eCcmqc
+- Prototype to Production with ADK（Google for Developers）：https://www.youtube.com/watch?v=jDCkirAz4-E
+- Google Antigravity: Hands on with our new agentic development platform（Google for Developers）：https://www.youtube.com/watch?v=uzFOhkORVfk
+- Build next-gen AI experiences with Google AI Studio and Google Antigravity（Google for Developers）：https://www.youtube.com/watch?v=orudZzP8vUc
+- Designing Claude Code（Anthropic）：https://www.youtube.com/watch?v=vLIDHi-1PVU
+- Prompting for Agents | Code w/ Claude（Anthropic）：https://www.youtube.com/watch?v=XSZP9GhhuAc
+- Why we built—and donated—the Model Context Protocol (MCP)（Anthropic）：https://www.youtube.com/watch?v=PLyCki2K0Lg
+- Lessons on AI agents from Claude Plays Pokemon（Anthropic）：https://www.youtube.com/watch?v=CXhYDOvgpuU
+- Building the future of agents with Claude（Anthropic）：https://www.youtube.com/watch?v=XuvKFsktX0Q
+- The future of agentic coding with Claude Code（Anthropic）：https://www.youtube.com/watch?v=iF9iV4xponk
+- Tips for building AI agents（Anthropic）：https://www.youtube.com/watch?v=LP5OCa20Zpg
+- Building more effective AI agents（Anthropic）：https://www.youtube.com/watch?v=uhJJgc-0iTQ
 - Model Whisperers: How Evals and Prompts Shape Agent Behavior（AI Engineer）：https://www.youtube.com/watch?v=xyL2Ltkh-SA
 - How OpenAI got hacked with an image（LiveOverflow）：https://www.youtube.com/watch?v=gjHh9g7yo9Y
 - Everything Is a Rollout（AI Engineer）：https://www.youtube.com/watch?v=jRCpXUjz4CI
