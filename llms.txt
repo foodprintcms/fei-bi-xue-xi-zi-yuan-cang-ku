@@ -1,0 +1,51 @@
+# 飛比學習資源倉庫
+
+英文 YouTube 學習頻道倉庫，共 20 個頻道、0 條已收藏影片。
+
+## 目錄
+
+- https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/index.html
+- https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/index.md
+
+## 頻道
+
+- AI Engineer（Agent 信任、身份、evals，@aidotengineer）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/1.html
+- AI Engineer Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/1.md
+- Latent Space（Agent 信任、身份、evals，@LatentSpacePod）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/2.html
+- Latent Space Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/2.md
+- LangChain（Agent 信任、身份、evals，@LangChain）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/3.html
+- LangChain Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/3.md
+- Machine Learning Street Talk（Agent 信任、身份、evals，@MachineLearningStreetTalk）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/4.html
+- Machine Learning Street Talk Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/4.md
+- Matt Pocock（Agentic coding，@mattpocockuk）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.html
+- Matt Pocock Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.md
+- IndyDevDan（Agentic coding，@IndyDevDan）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/6.html
+- IndyDevDan Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/6.md
+- Cole Medin（Agentic coding，@ColeMedin）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/7.html
+- Cole Medin Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/7.md
+- Theo – t3.gg（Agentic coding，@t3dotgg）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/8.html
+- Theo – t3.gg Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/8.md
+- Anthropic（平台第一手，@anthropic-ai）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/9.html
+- Anthropic Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/9.md
+- Google for Developers（平台第一手，@GoogleDevelopers）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/10.html
+- Google for Developers Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/10.md
+- AWS Developers（平台第一手，@awsdevelopers）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/11.html
+- AWS Developers Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/11.md
+- OpenAI（平台第一手，@OpenAI）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/12.html
+- OpenAI Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/12.md
+- Y Combinator（Use case 同生意，@ycombinator）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/13.html
+- Y Combinator Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/13.md
+- Greg Isenberg（Use case 同生意，@GregIsenberg）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/14.html
+- Greg Isenberg Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/14.md
+- Nate Herk（Use case 同生意，@nateherk）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/15.html
+- Nate Herk Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/15.md
+- Olivio Sarikas（Use case 同生意，@OlivioSarikas）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/16.html
+- Olivio Sarikas Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/16.md
+- Dwarkesh Patel（底層同廣角，@dwarkeshpatel）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/17.html
+- Dwarkesh Patel Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/17.md
+- Yannic Kilcher（底層同廣角，@YannicKilcher）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.html
+- Yannic Kilcher Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.md
+- ByteByteGo（底層同廣角，@ByteByteGo）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/19.html
+- ByteByteGo Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/19.md
+- LiveOverflow（底層同廣角，@LiveOverflow）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/20.html
+- LiveOverflow Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/20.md
