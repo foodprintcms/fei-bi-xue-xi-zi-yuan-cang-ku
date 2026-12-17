@@ -1,5 +1,17 @@
 # 飛比學習資源倉庫
 
+
+## 我嘅學習方向（2026-12-17 定）
+
+唔係學點寫 code，係點設計、管理、使用 AI Agent。
+
+1. 原子理論整合：Memory Management、Orchestration、Planning、Self-improving、Verification、Proof by evidence
+2. 平台落地：Claude／Muse／Antigravity／OpenAI／國內 Harness，包 Claude Code、Claude Cowork、Antigravity Orchestration agent 等 feature
+3. 新好用 Model：Muse Ember & Wunder、Seedance、Seed Audio、Gemini 4 等實測點用
+4. Methodology／Skills：pstack、OpenSpec 等套落自己 workflow
+5. 案例生態：實用案例、新聞、Cloud／Local VM for agent、pahud notes、OpenAB、豆包
+
+已確認照搵四主題：Agent Memory 設計、Self-improving loop、國內 Harness／Agent 生態、Cloud／Local VM for agent。
 共 20 個頻道、0 條已收藏影片。
 
 ## Agent 信任、身份、evals
