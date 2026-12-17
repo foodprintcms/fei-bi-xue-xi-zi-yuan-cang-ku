@@ -1,9 +1,200 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Engineer | 飛比學習資源倉庫</title><style>body{font-family:-apple-system,'PingFang HK','Microsoft JhengHei',sans-serif;background:#0b1f3a;color:#eef4fb;margin:0;line-height:1.7}main{max-width:880px;margin:0 auto;padding:28px 18px 60px}a{color:#2dd4bf}h1{font-size:28px}h2{margin-top:36px;border-bottom:2px solid #2dd4bf;padding-bottom:6px}.card{background:#fff;color:#14243d;border-radius:14px;padding:16px 18px;margin:12px 0}.card a{color:#0f766e;font-weight:700}.tag{display:inline-block;background:#e0f2f1;color:#0f766e;border-radius:999px;padding:1px 10px;margin:2px 4px 2px 0;font-size:13px}.meta{color:#5b6b82;font-size:14px}.lead{color:#c7d7ea}</style></head><body><main>
-<p><a href="https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/">← 飛比學習資源倉庫</a></p><h1>AI Engineer</h1>
-<p class="meta">Agent 信任、身份、evals · <a href="https://www.youtube.com/@aidotengineer">@aidotengineer</a> · 已收藏 0 條影片</p>
-<p><span class="tag">大會 talk</span><span class="tag">agent 架構</span><span class="tag">evals</span><span class="tag">context engineering</span></p>
-<h2>點解收藏</h2><p>大會 talk 合集，Lauren Tan 本人嗰條就係呢度出。原講者、唔係二手轉述，副類別闊到 agent 架構、evals、context engineering。</p>
-<h2>符合條件</h2><p>揀原講者講 agent 點入團隊：權限點逐級賺、evals／verification 點做、context engineering 實作。唔要產品宣傳 talk 同純模型發佈會。</p>
-<h2>已收藏影片</h2><p>暫時未收藏影片。</p>
-<p class="meta">Markdown 版：<a href="https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/1.md">https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/1.md</a></p>
-</main></body></html>
+<!DOCTYPE html>
+    <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AI Engineer | 飛比學習資源倉庫</title><style>
+:root{--bg:#f2f5f6;--surface:#fff;--surface-alt:#e8eff1;--text:#203744;--dim:#5d7482;--border:#d5e0e4;--accent:#087c73;--accent-deep:#076d68;--navy:#102d40;--mint:#7de0c7;--danger:#b3261e;--radius:16px}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1e2b;--surface:#14303f;--surface-alt:#1a3a4a;--text:#e6f0f3;--dim:#9db4bf;--border:#26505f;--accent:#2dd4bf;--accent-deep:#5eead4;--navy:#0a2436;--danger:#f2b8b5}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'PingFang HK','PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2,h3{font-family:'Songti TC','PMingLiU',serif;line-height:1.35}
+a{color:var(--accent-deep)}button{font:inherit;cursor:pointer;min-height:36px}
+header{background:var(--navy);color:#f6fbfc}header.wrap{padding:24px 16px 22px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--mint);margin:0}
+header h1{font-size:26px;margin:8px 0 6px}header p.lead{color:#d8e5ed;margin:0;max-width:680px}
+.collect{display:flex;gap:8px;margin-top:16px}
+.collect input{flex:1;min-width:0;border:0;border-radius:999px;padding:11px 16px;font-size:15px;background:#fff;color:#203744}
+.btn{border:0;border-radius:999px;padding:9px 18px;font-weight:700;background:var(--accent);color:#fff}
+.btn.navy{background:var(--navy);color:#fff}.btn.ghost{background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
+.btn.danger-ghost{background:transparent;color:var(--danger);box-shadow:inset 0 0 0 1px var(--border)}
+.btn.on{background:var(--navy);color:var(--mint)}
+.btn.small{padding:6px 14px;font-size:14px}
+.direction{background:rgba(255,255,255,.07);border:1px solid rgba(125,224,199,.35);border-radius:var(--radius);padding:14px 16px;margin-top:16px}
+.direction h2{font-size:17px;margin:0 0 6px;color:var(--mint)}.direction ol{margin:6px 0;padding-left:22px;color:#e6f0f3}
+.direction p{margin:6px 0;color:#c7d7ea;font-size:14px}
+main{padding:16px 0 90px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tab{border:0;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;background:var(--surface);color:var(--dim);box-shadow:inset 0 0 0 1px var(--border)}
+.tab[aria-pressed="true"]{background:var(--navy);color:#fff;box-shadow:none}
+.toolbar{display:flex;gap:8px;margin-top:16px}
+.toolbar input{flex:1;min-width:0;border:0;border-radius:999px;padding:11px 16px;font-size:15px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
+.toolbar select{border:0;border-radius:999px;padding:10px 12px;background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);font-size:14px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{border:0;border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600;background:var(--surface);color:var(--dim);box-shadow:inset 0 0 0 1px var(--border)}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff;box-shadow:none}
+.card{background:var(--surface);border-radius:var(--radius);box-shadow:0 1px 3px rgba(16,45,64,.08),inset 0 0 0 1px var(--border);margin-top:12px;overflow:hidden}
+.ch-head{display:block;width:100%;text-align:left;background:none;border:0;color:inherit;padding:16px}
+.ch-top{display:flex;gap:12px;align-items:flex-start}
+.avatar{flex:0 0 auto;width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--mint);display:flex;align-items:center;justify-content:center;font-family:'Songti TC',serif;font-weight:900;font-size:20px}
+.ch-main{flex:1;min-width:0}
+.tags{display:flex;flex-wrap:wrap;gap:5px;font-size:12px;font-weight:700}
+.tag{border-radius:999px;padding:2px 10px;background:var(--surface-alt);color:var(--dim)}
+.tag.cat{background:var(--navy);color:var(--mint)}
+.ch-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:7px}
+.ch-title h2{font-size:20px;margin:0}.handle{font-size:14px;color:var(--dim);font-weight:500;font-family:inherit}
+.count{flex:0 0 auto;font-size:14px;font-weight:700;color:var(--accent-deep)}
+.why{color:var(--dim);margin:6px 0 0;font-size:15px}
+.meta{color:var(--dim);font-size:14px;margin:8px 0 0}
+.ch-body{border-top:1px solid var(--border);padding:16px}
+label.flabel{font-size:14px;font-weight:700}
+textarea{width:100%;border:0;border-radius:14px;padding:11px 14px;font:inherit;font-size:15px;line-height:1.6;background:var(--bg);color:var(--text);box-shadow:inset 0 0 0 1px var(--border);margin-top:6px;resize:vertical}
+.btnrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px;align-items:center}
+.hint{color:var(--dim);font-size:14px;margin:8px 0 0}
+.video{background:var(--bg);border-radius:var(--radius);box-shadow:inset 0 0 0 1px var(--border);margin-top:12px;overflow:hidden}
+.video.vtop{display:flex;gap:12px;padding:12px}
+.video img.thumb{width:128px;height:72px;border-radius:9px;object-fit:cover;display:block;background:var(--surface-alt)}
+@media(min-width:640px){.video img.thumb{width:160px;height:90px}header h1{font-size:30px}}
+.vmain{flex:1;min-width:0}.vmain h3{font-size:17px;margin:0}.vmain h3 a{color:var(--text);text-decoration:none}
+.vmain h3 a:hover{text-decoration:underline}
+.vbtns{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
+.empty{text-align:center;padding:56px 16px}.empty h2{font-size:20px}.empty p{color:var(--dim);max-width:440px;margin:8px auto}
+.panel{background:var(--surface);border-radius:var(--radius);box-shadow:inset 0 0 0 1px var(--border);padding:18px 16px;margin-top:16px}
+.panel h2{font-size:20px;margin:0 0 6px}.panel p{color:var(--dim)}
+#toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:var(--navy);color:#f6fbfc;border:1px solid rgba(125,224,199,.5);border-radius:14px;padding:12px 18px;max-width:min(92vw,560px);font-size:15px;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#copybox{position:fixed;inset:0;background:rgba(8,25,38,.6);display:none;align-items:center;justify-content:center;z-index:60;padding:16px}
+#copybox.show{display:flex}
+#copybox.inner{background:var(--surface);color:var(--text);border-radius:var(--radius);padding:18px;max-width:560px;width:100%}
+footer{color:var(--dim);font-size:14px;padding:0 0 40px;word-break:break-all}
+</style></head><body>
+    <header><div class="wrap">
+    <p class="kicker"><a href="https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/" style="color:var(--mint)">← 飛比學習資源倉庫</a></p>
+    <h1>AI Engineer <span class="handle" style="color:#afc6d4">@aidotengineer</span></h1>
+    <p class="lead">大會 talk 合集，Lauren Tan 本人嗰條就係呢度出。原講者、唔係二手轉述，副類別闊到 agent 架構、evals、context engineering。</p>
+    <div class="tags" style="margin-top:12px"><span class="tag cat">Agent 信任、身份、evals</span><span class="tag">大會 talk</span><span class="tag">agent 架構</span><span class="tag">evals</span><span class="tag">context engineering</span></div>
+    </div></header>
+    <main><div class="wrap">
+    <section class="card"><div class="ch-body" style="border-top:0">
+    <label class="flabel" for="criteria">符合條件</label>
+    <textarea id="criteria" rows="3">用戶學習方向：唔學寫code，學設計/管理/使用AI Agent。揀原講者講Memory Management、Orchestration、Planning、Self-improving、Verification、Proof by evidence等原子理論同整合，或agent入團隊權限逐級賺、evals實作。唔要產品宣傳同純模型發佈。</textarea>
+    <div class="btnrow"><button type="button" class="btn" data-act="search">再搵</button>
+    <button type="button" class="btn ghost" data-act="orig">用原初條件</button>
+    <a href="https://www.youtube.com/@aidotengineer" target="_blank" rel="noreferrer">去頻道睇</a></div>
+    <p class="hint">上次再搵 2026-12-17，新入 7 條 已收藏 7 條影片。靜態網「再搵／錄入」會複製請求貼俾飛比同學真執行；打星、想學、唔Like、移除記喺呢部機。</p>
+    </div></section>
+    <article class="video" data-video="25" data-title="Model Whisperers: How Evals and Prompts Shape Agent Behavior" data-url="https://www.youtube.com/watch?v=xyL2Ltkh-SA"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=xyL2Ltkh-SA" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 Model Whisperers: How Evals and Prompts Shape Agent Behavior"><img class="thumb" loading="lazy" alt="Model Whisperers: How Evals and Prompts Shape Agent Behavior" src="https://img.youtube.com/vi/xyL2Ltkh-SA/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=xyL2Ltkh-SA" target="_blank" rel="noreferrer">Model Whisperers: How Evals and Prompts Shape Agent Behavior</a></h3>
+        <p class="why">Google 團隊分享生產級 agent evals 點做 trace 分析、LLM judge 校準同 critique loop，幫你判斷 agent 係咪真係做啱而唔係齋睇分數。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="25" aria-pressed="false" aria-label="打星 Model Whisperers: How Evals and Prompts Shape Agent Behavior">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="25" aria-pressed="false" aria-label="想學 Model Whisperers: How Evals and Prompts Shape Agent Behavior">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="25" aria-label="錄入飛比 Notes Model Whisperers: How Evals and Prompts Shape Agent Behavior">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="25" aria-label="移除 Model Whisperers: How Evals and Prompts Shape Agent Behavior">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="25" aria-label="唔Like Model Whisperers: How Evals and Prompts Shape Agent Behavior">唔Like</button>
+        </div></article><article class="video" data-video="23" data-title="Everything Is a Rollout" data-url="https://www.youtube.com/watch?v=jRCpXUjz4CI"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=jRCpXUjz4CI" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 Everything Is a Rollout"><img class="thumb" loading="lazy" alt="Everything Is a Rollout" src="https://img.youtube.com/vi/jRCpXUjz4CI/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=jRCpXUjz4CI" target="_blank" rel="noreferrer">Everything Is a Rollout</a></h3>
+        <p class="why">Laude Institute 講點將 eval 設計成 environment 加 verifier 嘅 rollout，係你想學 evals 實作同 verification 嘅第一手方法。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="23" aria-pressed="false" aria-label="打星 Everything Is a Rollout">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="23" aria-pressed="false" aria-label="想學 Everything Is a Rollout">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="23" aria-label="錄入飛比 Notes Everything Is a Rollout">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="23" aria-label="移除 Everything Is a Rollout">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="23" aria-label="唔Like Everything Is a Rollout">唔Like</button>
+        </div></article><article class="video" data-video="21" data-title="1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic" data-url="https://www.youtube.com/watch?v=wrfbI5eyLAI"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=wrfbI5eyLAI" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic"><img class="thumb" loading="lazy" alt="1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic" src="https://img.youtube.com/vi/wrfbI5eyLAI/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=wrfbI5eyLAI" target="_blank" rel="noreferrer">1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic</a></h3>
+        <p class="meta">2026-11</p><p class="why">Anthropic 第一手講千個 agent 點自組織 orchestration，同埋 dreaming 點修正被污染嘅 memory，兩大原子理論一次過睇晒。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="21" aria-pressed="false" aria-label="打星 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="21" aria-pressed="false" aria-label="想學 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="21" aria-label="錄入飛比 Notes 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="21" aria-label="移除 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="21" aria-label="唔Like 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem — Lance Martin, Anthropic">唔Like</button>
+        </div></article><article class="video" data-video="17" data-title="Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain" data-url="https://www.youtube.com/watch?v=CvRngaQZQ3Y"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=CvRngaQZQ3Y" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain"><img class="thumb" loading="lazy" alt="Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain" src="https://img.youtube.com/vi/CvRngaQZQ3Y/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=CvRngaQZQ3Y" target="_blank" rel="noreferrer">Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain</a></h3>
+        <p class="meta">20 min · 2026-08</p><p class="why">LangChain 應用研究負責人講點由 traces 挖失敗、做 evals 同 continual learning，係 self-improving loop 點避免越學越偏嘅實作框架。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="17" aria-pressed="false" aria-label="打星 Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="17" aria-pressed="false" aria-label="想學 Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="17" aria-label="錄入飛比 Notes Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="17" aria-label="移除 Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="17" aria-label="唔Like Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain">唔Like</button>
+        </div></article><article class="video" data-video="15" data-title="Lessons from Studying Every Memory System — Shlok Khemani, Independent" data-url="https://www.youtube.com/watch?v=5ZGyKWjQDr0"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=5ZGyKWjQDr0" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 Lessons from Studying Every Memory System — Shlok Khemani, Independent"><img class="thumb" loading="lazy" alt="Lessons from Studying Every Memory System — Shlok Khemani, Independent" src="https://img.youtube.com/vi/5ZGyKWjQDr0/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=5ZGyKWjQDr0" target="_blank" rel="noreferrer">Lessons from Studying Every Memory System — Shlok Khemani, Independent</a></h3>
+        <p class="meta">19 min · 2026-08</p><p class="why">逆向拆解 ChatGPT、Claude、Gemini 嘅 memory 設計同取捨，直接幫你諗長期記憶應該記乜、點更新先唔會記錯。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="15" aria-pressed="false" aria-label="打星 Lessons from Studying Every Memory System — Shlok Khemani, Independent">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="15" aria-pressed="false" aria-label="想學 Lessons from Studying Every Memory System — Shlok Khemani, Independent">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="15" aria-label="錄入飛比 Notes Lessons from Studying Every Memory System — Shlok Khemani, Independent">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="15" aria-label="移除 Lessons from Studying Every Memory System — Shlok Khemani, Independent">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="15" aria-label="唔Like Lessons from Studying Every Memory System — Shlok Khemani, Independent">唔Like</button>
+        </div></article><article class="video" data-video="13" data-title="Closing the Agentic Loop — Kent C. Dodds" data-url="https://www.youtube.com/watch?v=Zo4hSRXD1Ww"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=Zo4hSRXD1Ww" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 Closing the Agentic Loop — Kent C. Dodds"><img class="thumb" loading="lazy" alt="Closing the Agentic Loop — Kent C. Dodds" src="https://img.youtube.com/vi/Zo4hSRXD1Ww/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=Zo4hSRXD1Ww" target="_blank" rel="noreferrer">Closing the Agentic Loop — Kent C. Dodds</a></h3>
+        <p class="meta">2026-12</p><p class="why">佢親身示範點用 verification、限制 blast radius 同 friction log 閉合 agentic loop，係 proof by evidence 落地嘅完整例子。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="13" aria-pressed="false" aria-label="打星 Closing the Agentic Loop — Kent C. Dodds">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="13" aria-pressed="false" aria-label="想學 Closing the Agentic Loop — Kent C. Dodds">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="13" aria-label="錄入飛比 Notes Closing the Agentic Loop — Kent C. Dodds">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="13" aria-label="移除 Closing the Agentic Loop — Kent C. Dodds">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="13" aria-label="唔Like Closing the Agentic Loop — Kent C. Dodds">唔Like</button>
+        </div></article><article class="video" data-video="12" data-title="Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory" data-url="https://www.youtube.com/watch?v=PEkRWqhBbl4"><div class="vtop">
+        <a href="https://www.youtube.com/watch?v=PEkRWqhBbl4" target="_blank" rel="noreferrer" aria-label="去 YouTube 睇 Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory"><img class="thumb" loading="lazy" alt="Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory" src="https://img.youtube.com/vi/PEkRWqhBbl4/hqdefault.jpg"></a>
+        <div class="vmain"><h3><a href="https://www.youtube.com/watch?v=PEkRWqhBbl4" target="_blank" rel="noreferrer">Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory</a></h3>
+        <p class="meta">15 min · 2026-12</p><p class="why">Factory 核心 agent 團隊第一手講點用 checkpoint 同可量度質素俾 agent 逐級賺取自主權，正中你學管理 agent 權限嘅方向。</p></div></div>
+        <div class="vbtns">
+        <button type="button" class="btn small ghost" data-act="star" data-id="12" aria-pressed="false" aria-label="打星 Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory">☆ 打星</button>
+        <button type="button" class="btn small ghost" data-act="want" data-id="12" aria-pressed="false" aria-label="想學 Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory">想學</button>
+        <button type="button" class="btn small" data-act="ingest" data-id="12" aria-label="錄入飛比 Notes Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory">錄入</button>
+        <button type="button" class="btn small ghost" data-act="remove" data-id="12" aria-label="移除 Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory">移除</button>
+        <button type="button" class="btn small danger-ghost" data-act="dislike" data-id="12" aria-label="唔Like Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory">唔Like</button>
+        </div></article>
+    </div></main>
+    <footer><div class="wrap"><p>Markdown 版：<a href="https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/1.md">https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/1.md</a></p></div></footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script>const CHID=1,CHNAME="AI Engineer",CHHANDLE="@aidotengineer",ORIGCRIT="揀原講者講 agent 點入團隊：權限點逐級賺、evals／verification 點做、context engineering 實作。唔要產品宣傳 talk 同純模型發佈會。";
+const LSKEY='feibi-warehouse-v1';
+let S={starred:[],want:[],removed:[],disliked:[],criteria:{},profile:null};
+try{const raw=localStorage.getItem(LSKEY);if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
+function save(){try{localStorage.setItem(LSKEY,JSON.stringify(S));}catch(e){}}
+let toastTimer=null;
+function toast(msg){const t=document.querySelector('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),5200);}
+function copyText(text,okMsg){
+const fallback=()=>{const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();toast('自動複製唔到，請複製已選取嘅文字貼俾飛比同學：'+text);};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>toast(okMsg)).catch(fallback);}
+else fallback();
+}
+function refresh(){
+document.querySelectorAll('[data-video]').forEach(card=>{
+const id=Number(card.dataset.video);
+const hidden=S.removed.includes(id)||S.disliked.some(d=>d.id===id);
+card.style.display=hidden?'none':'';
+const star=card.querySelector('[data-act="star"]'),want=card.querySelector('[data-act="want"]');
+const so=S.starred.includes(id),wo=S.want.includes(id);
+star.textContent=so?'★ 已打星':'☆ 打星';star.className='btn small '+(so?'on':'ghost');star.setAttribute('aria-pressed',String(so));
+want.textContent=wo?'想學 ✓':'想學';want.className='btn small '+(wo?'on':'ghost');want.setAttribute('aria-pressed',String(wo));
+});
+}
+document.addEventListener('click',e=>{
+const b=e.target.closest('[data-act]');if(!b)return;
+const act=b.dataset.act,id=Number(b.dataset.id);
+const card=b.closest('[data-video]');
+const title=card?card.dataset.title:'',url=card?card.dataset.url:'';
+const toggle=arr=>{const i=arr.indexOf(id);if(i>=0)arr.splice(i,1);else arr.push(id);return i<0;};
+if(act==='star'){toast(toggle(S.starred)?'打咗星，喺主頁「打星」tab 搵得返。':'取消咗打星。');}
+else if(act==='want'){toast(toggle(S.want)?'記低咗想學，之後先變深入學習課程。':'取消咗想學紀錄。');}
+else if(act==='remove'){if(!S.removed.includes(id))S.removed.push(id);toast('移除咗「'+title+'」（呢部機隱藏）。');}
+else if(act==='dislike'){if(!S.disliked.some(d=>d.id===id))S.disliked.unshift({id:id,title:title,url:url,channelName:CHNAME,channelHandle:CHHANDLE,date:new Date().toISOString().slice(0,10)});toast('記低咗唔Like，主頁「唔Like紀錄」可以還原。');}
+else if(act==='ingest'){copyText('請將呢條片錄入飛比 Notes（由飛比學習資源倉庫錄入）：\n'+title+'\n'+url+'\n頻道：'+CHNAME+' '+CHHANDLE,'已複製錄入請求，貼俾飛比同學或者去管理空間撳「錄入」真執行。');return;}
+else if(act==='search'){const crit=document.querySelector('#criteria').value;copyText('請喺飛比學習資源倉庫對頻道「'+CHNAME+'」（'+CHHANDLE+'）行「再搵」，符合條件：\n'+crit,'已複製再搵請求，貼俾飛比同學或者去管理空間撳「再搵」真執行。');return;}
+else if(act==='orig'){document.querySelector('#criteria').value=ORIGCRIT;S.criteria[CHID]=ORIGCRIT;save();toast('已載入原初條件。');return;}
+save();refresh();
+});
+const critEl=document.querySelector('#criteria');
+if(critEl){if(CHID in S.criteria)critEl.value=S.criteria[CHID];critEl.addEventListener('input',()=>{S.criteria[CHID]=critEl.value;save();});}
+refresh();
+</script>
+    </body></html>
+    
