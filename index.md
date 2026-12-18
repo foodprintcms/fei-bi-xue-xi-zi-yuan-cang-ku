@@ -2,15 +2,15 @@
 
 公開互動版：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/
 
-共 20 個頻道、41 條已收藏影片（快照 2026-12-18）。俾 agent 用：先揀分類，再入頻道或者影片。所有連結都係完整 URL。
+共 20 個頻道、56 條已收藏影片（快照 2026-12-18）。俾 agent 用：先揀分類，再入頻道或者影片。所有連結都係完整 URL。
 
 ## 分類索引（先揀分類）
 
 - Agent 信任、身份、evals（4 個頻道、15 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agent-trust-evals.md
-- Agentic coding（4 個頻道、6 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agentic-coding.md
+- Agentic coding（4 個頻道、14 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agentic-coding.md
 - 平台第一手（4 個頻道、16 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/platforms-first-hand.md
 - Use case 同生意（4 個頻道、0 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/use-cases-business.md
-- 底層同廣角（4 個頻道、4 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/foundations-wide-angle.md
+- 底層同廣角（4 個頻道、11 條片）: https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/foundations-wide-angle.md
 
 ## 我嘅學習方向（2026-12-17 定）
 
@@ -107,7 +107,7 @@ AI engineer 圈嘅長訪談，成日問到「點驗證、點 scale、邊度會�
 
 分類索引：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agentic-coding.md
 
-#### Matt Pocock（Agentic coding，@mattpocockuk，已收藏 0 條）
+#### Matt Pocock（Agentic coding，@mattpocockuk，已收藏 8 條）
 
 - 頻道頁：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.html
 - Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.md
@@ -115,7 +115,14 @@ AI engineer 圈嘅長訪談，成日問到「點驗證、點 scale、邊度會�
 
 你睇過佢訪問 Lauren；佢自己頻道講 skills、grill-me、spec-driven，係「點將方法寫成 agent 跟到嘅流程」，同 pstack 互相印證。
 
-暫時未收藏影片。
+- [New Skills! v1.2 brings /wait-what, /writing-for-agents, and fixes /grill-me](https://www.youtube.com/watch?v=gaDdrDdczO4)（11:37 · 2026-08） — /writing-for-agents 講點寫 agent 真係跟到嘅指令、grill 改成按依賴圖分輪問，係 skills 設計本身嘅第一手講解。
+- [New Skills! v1.3 brings /pr, /implement-spec, and /retro](https://www.youtube.com/watch?v=BsJGo1wFTvQ)（14:33 · 2026-10） — /implement-spec 按 spec 嘅依賴圖平行派工、/retro 由 session 學嘢改環境，正中你想學嘅 spec 落地同 self-improving loop。
+- [/wayfinder: Nothing is too big to plan anymore](https://www.youtube.com/watch?v=F3lL98Pj90o)（15:08 · 2026-07） — 大到一個 session 問唔完嘅工作點拆成 decision tickets 跨 session 規劃，係 orchestration 同 planning 嘅 skills 設計範例。
+- [Don't waste time on specs: /prototype instead](https://www.youtube.com/watch?v=n0VhIVtviC0)（10:58 · 2026-07） — 對 spec-driven 提出反方觀點：問唔清嘅高保真問題用 throwaway prototype 答，幫你校準 spec 要寫到邊個程度。
+- [I stopped using /grill-me for coding. Here’s what I use instead:](https://www.youtube.com/watch?v=6BB6exR8Zd8)（15:16 · 2026-05） — 由 grill-me 進化到 grill-with-docs，將共同語言同決策寫入 glossary／ADR，係需求澄清加 agent 長期記憶嘅實作。
+- [9 Things People Get Wrong With My /grill-* skills](https://www.youtube.com/watch?v=UzMNBN6xLLA)（13:27 · 2026-05） — 講 grill 問需求時嘅 scope、主動參與同邊啲問題問唔出要轉 prototype，幫你判斷開工前問到幾清楚先夠。
+- [mattpocock/skills: A complete AI Coding workflow, end-to-end](https://www.youtube.com/watch?v=M6mYodf0dJM)（17:16 · 2026-05） — 成套 skills 點串成 grill-with-docs→to-spec→to-tickets→implement→review 流程，係將方法寫成 agent 跟到嘅流程嘅第一手示範。
+- [Watch me ship a 21,000-line feature with mattpocock/skills](https://www.youtube.com/watch?v=jVBlkOF8sHk)（1:09:29 · 2026-11） — 真實大功能由 grill 問清需求、寫 spec 同 tickets、平行 implement 到 retro 全程實演，正好同 pstack 嘅驗證同流程思維互相印證。
 
 #### IndyDevDan（Agentic coding，@IndyDevDan，已收藏 0 條）
 
@@ -164,14 +171,14 @@ context engineering、agent memory、software factory 實作。你學完「先�
 
 Claude Code、MCP、agent 設計原則嘅源頭，講者多數係起嗰套系統嘅工程師。你用緊 Muse，呢度係官方 doctrine，同實際體驗對照最有價值。
 
-- [Designing Claude Code](https://www.youtube.com/watch?v=vLIDHi-1PVU) — Claude Code 設計主管講 harness 本身點設計、slash commands／settings／CLAUDE.md 點分工，啱你諗點設計 agent 介面同控制面。
-- [Prompting for Agents | Code w/ Claude](https://www.youtube.com/watch?v=XSZP9GhhuAc) — Code w/ Claude 實作講點俾 agent 目標、工具同驗證方式，唔係齋 prompt 技巧而係點管理 agent 做嘢。
-- [Why we built—and donated—the Model Context Protocol (MCP)](https://www.youtube.com/watch?v=PLyCki2K0Lg) — MCP 創作者第一手講工具接駁標準同邊界點定，幫你判斷 agent 權限同工具面點設計先安全。
-- [Lessons on AI agents from Claude Plays Pokemon](https://www.youtube.com/watch?v=CXhYDOvgpuU) — 長任務入面點用 knowledge base 同 context 壓縮記住嘢，正係你 Agent Memory 點設計嗰條線嘅實證案例。
-- [Building the future of agents with Claude](https://www.youtube.com/watch?v=XuvKFsktX0Q) — 講 Agent SDK、context 管理、memory 同 observability 點令 agent 自我改進，連繫你 self-improving loop 主題。
-- [The future of agentic coding with Claude Code](https://www.youtube.com/watch?v=iF9iV4xponk) — Claude Code 創作者 Boris Cherny 講 harness、權限、hooks／subagents 同 plan mode 點按任務大小放手，啱你 Claude 落地進階。
-- [Tips for building AI agents](https://www.youtube.com/watch?v=LP5OCa20Zpg) — Anthropic 講 workflow 定 agent 點揀、工具設計同簡單架構原則，係你原子理論整合嘅地基。
-- [Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ) — Erik Schluntz 第一手講 multi-agent orchestrator／subagent、Skills 同 closed-loop verification，正對你學點設計同管理 agent 而唔係寫 code。
+- [Designing Claude Code](https://www.youtube.com/watch?v=vLIDHi-1PVU)（12:04） — Claude Code 設計主管講 harness 本身點設計、slash commands／settings／CLAUDE.md 點分工，啱你諗點設計 agent 介面同控制面。
+- [Prompting for Agents | Code w/ Claude](https://www.youtube.com/watch?v=XSZP9GhhuAc)（29:27） — Code w/ Claude 實作講點俾 agent 目標、工具同驗證方式，唔係齋 prompt 技巧而係點管理 agent 做嘢。
+- [Why we built—and donated—the Model Context Protocol (MCP)](https://www.youtube.com/watch?v=PLyCki2K0Lg)（35:32） — MCP 創作者第一手講工具接駁標準同邊界點定，幫你判斷 agent 權限同工具面點設計先安全。
+- [Lessons on AI agents from Claude Plays Pokemon](https://www.youtube.com/watch?v=CXhYDOvgpuU)（44:50） — 長任務入面點用 knowledge base 同 context 壓縮記住嘢，正係你 Agent Memory 點設計嗰條線嘅實證案例。
+- [Building the future of agents with Claude](https://www.youtube.com/watch?v=XuvKFsktX0Q)（22:11 · 2025-10） — 講 Agent SDK、context 管理、memory 同 observability 點令 agent 自我改進，連繫你 self-improving loop 主題。
+- [The future of agentic coding with Claude Code](https://www.youtube.com/watch?v=iF9iV4xponk)（20:21） — Claude Code 創作者 Boris Cherny 講 harness、權限、hooks／subagents 同 plan mode 點按任務大小放手，啱你 Claude 落地進階。
+- [Tips for building AI agents](https://www.youtube.com/watch?v=LP5OCa20Zpg)（18:20） — Anthropic 講 workflow 定 agent 點揀、工具設計同簡單架構原則，係你原子理論整合嘅地基。
+- [Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ)（18:58 · 2025-10） — Erik Schluntz 第一手講 multi-agent orchestrator／subagent、Skills 同 closed-loop verification，正對你學點設計同管理 agent 而唔係寫 code。
 
 #### Google for Developers（平台第一手，@GoogleDevelopers，已收藏 8 條）
 
@@ -181,14 +188,14 @@ Claude Code、MCP、agent 設計原則嘅源頭，講者多數係起嗰套系統
 
 Antigravity、Gemini、ADK、MCP 官方教學。你學緊 Antigravity，官方片補返第三方教學冇講嘅設計意圖，例如點解要有 Artifacts 俾人審。
 
-- [How to build AI agents with memory](https://www.youtube.com/watch?v=sMtrelDNxIc) — Vertex AI Memory Bank 團隊講 ADK 入面持久記憶、consolidation、retrieval 同 TTL，連繫你學緊嘅 agent memory 設計。
-- [Build a Browser Use Agent with ADK and Selenium](https://www.youtube.com/watch?v=hPzjkQFV5yI) — 有 root agent／sub-agent 架構同 evaluation、testing 章節，示範點編排瀏覽器 agent 又點驗證佢做得啱唔啱。
-- [How to secure your AI Agents: A Technical Deep-dive](https://www.youtube.com/watch?v=jZXvqEqJT7o) — 技術 deep-dive 講 agent 安全、guardrails 同人手監督，啱你設計審核同權限邊界嗰陣做取捨。
-- [Vibe coding and context engineering with ADK](https://www.youtube.com/watch?v=a7nJeXk6VxU) — 講點用 context files 同 PRD／設計意圖輸入去 steer ADK agent，幫你將設計意圖變成可審核嘅 agent 約束。
-- [A2A and MCP explained: with ADK](https://www.youtube.com/watch?v=W3h_-eCcmqc) — 用供應鏈場景示範 ADK agents 經 A2A 溝通、再用 MCP 接工具同資料，直接對應你想學嘅 MCP 整合同意圖分工。
-- [Prototype to Production with ADK](https://www.youtube.com/watch?v=jDCkirAz4-E) — 講 ADK 由原型去到 production 嘅 sequential／loop pipeline 編排、artifacts 同 observability，唔係入門 quickstart 而係營運層面嘅進階。
-- [Google Antigravity: Hands on with our new agentic development platform](https://www.youtube.com/watch?v=uzFOhkORVfk) — 章節深入講 artifacts、非同步回饋、Agent Manager 同平行 agents，啱你研究點用人機協作審核去管多個 agent。
-- [Build next-gen AI experiences with Google AI Studio and Google Antigravity](https://www.youtube.com/watch?v=orudZzP8vUc) — I/O 長片示範 Antigravity agent 自主規劃架構、改多個檔案同做端到端瀏覽器測試，正係你學緊嘅落地編排同驗證 agent 工作。
+- [How to build AI agents with memory](https://www.youtube.com/watch?v=sMtrelDNxIc)（44:43 · 2025-10） — Vertex AI Memory Bank 團隊講 ADK 入面持久記憶、consolidation、retrieval 同 TTL，連繫你學緊嘅 agent memory 設計。
+- [Build a Browser Use Agent with ADK and Selenium](https://www.youtube.com/watch?v=hPzjkQFV5yI)（37:16 · 2025-05） — 有 root agent／sub-agent 架構同 evaluation、testing 章節，示範點編排瀏覽器 agent 又點驗證佢做得啱唔啱。
+- [How to secure your AI Agents: A Technical Deep-dive](https://www.youtube.com/watch?v=jZXvqEqJT7o)（24:00 · 2025-12） — 技術 deep-dive 講 agent 安全、guardrails 同人手監督，啱你設計審核同權限邊界嗰陣做取捨。
+- [Vibe coding and context engineering with ADK](https://www.youtube.com/watch?v=a7nJeXk6VxU)（46:46 · 2025-11） — 講點用 context files 同 PRD／設計意圖輸入去 steer ADK agent，幫你將設計意圖變成可審核嘅 agent 約束。
+- [A2A and MCP explained: with ADK](https://www.youtube.com/watch?v=W3h_-eCcmqc)（24:52 · 2025-12） — 用供應鏈場景示範 ADK agents 經 A2A 溝通、再用 MCP 接工具同資料，直接對應你想學嘅 MCP 整合同意圖分工。
+- [Prototype to Production with ADK](https://www.youtube.com/watch?v=jDCkirAz4-E)（45:34） — 講 ADK 由原型去到 production 嘅 sequential／loop pipeline 編排、artifacts 同 observability，唔係入門 quickstart 而係營運層面嘅進階。
+- [Google Antigravity: Hands on with our new agentic development platform](https://www.youtube.com/watch?v=uzFOhkORVfk)（44:49） — 章節深入講 artifacts、非同步回饋、Agent Manager 同平行 agents，啱你研究點用人機協作審核去管多個 agent。
+- [Build next-gen AI experiences with Google AI Studio and Google Antigravity](https://www.youtube.com/watch?v=orudZzP8vUc)（42:12 · 2026-05） — I/O 長片示範 Antigravity agent 自主規劃架構、改多個檔案同做端到端瀏覽器測試，正係你學緊嘅落地編排同驗證 agent 工作。
 
 #### AWS Developers（平台第一手，@awsdevelopers，已收藏 0 條）
 
@@ -268,7 +275,7 @@ AI 圖像／影片 workflow 實作派，本地模型、ComfyUI、生成工具深
 
 暫時未收藏影片。
 
-#### Yannic Kilcher（底層同廣角，@YannicKilcher，已收藏 0 條）
+#### Yannic Kilcher（底層同廣角，@YannicKilcher，已收藏 7 條）
 
 - 頻道頁：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.html
 - Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.md
@@ -276,7 +283,13 @@ AI 圖像／影片 workflow 實作派，本地模型、ComfyUI、生成工具深
 
 逐段拆 paper，專講方法企唔企得住。你學 verification 嘅精神，其實同佢拆論文係同一種肌肉。
 
-暫時未收藏影片。
+- [On the Biology of a Large Language Model (Part 1)](https://www.youtube.com/watch?v=mU3g2YPKlsA)（54:04 · 2025-04） — 拆 Anthropic 點用證據追蹤模型內部機制，幫你理解 verification 唔止睇輸出、仲要 proof by evidence。
+- [[GRPO Explained] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://www.youtube.com/watch?v=bAWV_yrqx4w)（1:08:59 · 2025-01） — 深入拆 GRPO 點用可驗證 reward 推 reasoning，連繫到 self-improving loop 點避免越學越偏。
+- [GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models](https://www.youtube.com/watch?v=Bs6eyNQjGpo)（37:06 · 2024-10） — 逐段質疑 benchmark 點證明模型真推理定 pattern matching，係你做 evals 同 verification 設計嘅好教材。
+- [[Video Response] What Cloudflare's code mode misses about MCP and tool calling](https://www.youtube.com/watch?v=0bpYCxv2qhw)（13:19 · 2025-10） — 直接講 MCP 同 tool calling 設計漏咗咩，啱你落地設計 agent 工具介面同 orchestration 時避坑。
+- [[Paper Analysis] On the Theoretical Limitations of Embedding-Based Retrieval (Warning: Rant)](https://www.youtube.com/watch?v=zKohTkN0Fyk)（48:57 · 2025-10） — 質疑 embedding retrieval 嘅理論上限同 benchmark 證據，提醒你設計 agent 記憶檢索時唔好盲信向量搜尋。
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance (Paper Analysis)](https://www.youtube.com/watch?v=hpC4qjWu_aY)（37:49 · 2025-07） — 用實驗證據拆長 context 點解越塞越差，直接幫你做 context 壓縮同 context engineering 嘅取捨判斷。
+- [Titans: Learning to Memorize at Test Time (Paper Analysis)](https://www.youtube.com/watch?v=v67plFw1nMw)（32:31 · 2025-12） — 逐段拆 test-time 長期記憶點寫入同遺忘，正對你 Agent Memory 點設計、邊啲記邊啲唔記嘅主線，仲質疑 novelty claim。
 
 #### ByteByteGo（底層同廣角，@ByteByteGo，已收藏 0 條）
 

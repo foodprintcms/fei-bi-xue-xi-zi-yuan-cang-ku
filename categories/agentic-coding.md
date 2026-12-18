@@ -1,12 +1,12 @@
 # Agentic coding
 
-飛比學習資源倉庫分類索引：4 個頻道、6 條已收藏影片。所有連結都係完整 URL。
+飛比學習資源倉庫分類索引：4 個頻道、14 條已收藏影片。所有連結都係完整 URL。
 
 - 主索引：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/index.md
 - 互動版：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/
 - llms.txt：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/llms.txt
 
-## Matt Pocock（Agentic coding，@mattpocockuk，已收藏 0 條）
+## Matt Pocock（Agentic coding，@mattpocockuk，已收藏 8 條）
 
 - 頻道頁：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.html
 - Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.md
@@ -14,7 +14,14 @@
 
 你睇過佢訪問 Lauren；佢自己頻道講 skills、grill-me、spec-driven，係「點將方法寫成 agent 跟到嘅流程」，同 pstack 互相印證。
 
-暫時未收藏影片。
+- [New Skills! v1.2 brings /wait-what, /writing-for-agents, and fixes /grill-me](https://www.youtube.com/watch?v=gaDdrDdczO4)（11:37 · 2026-08） — /writing-for-agents 講點寫 agent 真係跟到嘅指令、grill 改成按依賴圖分輪問，係 skills 設計本身嘅第一手講解。
+- [New Skills! v1.3 brings /pr, /implement-spec, and /retro](https://www.youtube.com/watch?v=BsJGo1wFTvQ)（14:33 · 2026-10） — /implement-spec 按 spec 嘅依賴圖平行派工、/retro 由 session 學嘢改環境，正中你想學嘅 spec 落地同 self-improving loop。
+- [/wayfinder: Nothing is too big to plan anymore](https://www.youtube.com/watch?v=F3lL98Pj90o)（15:08 · 2026-07） — 大到一個 session 問唔完嘅工作點拆成 decision tickets 跨 session 規劃，係 orchestration 同 planning 嘅 skills 設計範例。
+- [Don't waste time on specs: /prototype instead](https://www.youtube.com/watch?v=n0VhIVtviC0)（10:58 · 2026-07） — 對 spec-driven 提出反方觀點：問唔清嘅高保真問題用 throwaway prototype 答，幫你校準 spec 要寫到邊個程度。
+- [I stopped using /grill-me for coding. Here’s what I use instead:](https://www.youtube.com/watch?v=6BB6exR8Zd8)（15:16 · 2026-05） — 由 grill-me 進化到 grill-with-docs，將共同語言同決策寫入 glossary／ADR，係需求澄清加 agent 長期記憶嘅實作。
+- [9 Things People Get Wrong With My /grill-* skills](https://www.youtube.com/watch?v=UzMNBN6xLLA)（13:27 · 2026-05） — 講 grill 問需求時嘅 scope、主動參與同邊啲問題問唔出要轉 prototype，幫你判斷開工前問到幾清楚先夠。
+- [mattpocock/skills: A complete AI Coding workflow, end-to-end](https://www.youtube.com/watch?v=M6mYodf0dJM)（17:16 · 2026-05） — 成套 skills 點串成 grill-with-docs→to-spec→to-tickets→implement→review 流程，係將方法寫成 agent 跟到嘅流程嘅第一手示範。
+- [Watch me ship a 21,000-line feature with mattpocock/skills](https://www.youtube.com/watch?v=jVBlkOF8sHk)（1:09:29 · 2026-11） — 真實大功能由 grill 問清需求、寫 spec 同 tickets、平行 implement 到 retro 全程實演，正好同 pstack 嘅驗證同流程思維互相印證。
 
 ## IndyDevDan（Agentic coding，@IndyDevDan，已收藏 0 條）
 

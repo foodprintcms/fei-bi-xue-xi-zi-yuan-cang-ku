@@ -1,6 +1,6 @@
 # 底層同廣角
 
-飛比學習資源倉庫分類索引：4 個頻道、4 條已收藏影片。所有連結都係完整 URL。
+飛比學習資源倉庫分類索引：4 個頻道、11 條已收藏影片。所有連結都係完整 URL。
 
 - 主索引：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/index.md
 - 互動版：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/
@@ -16,7 +16,7 @@
 
 暫時未收藏影片。
 
-## Yannic Kilcher（底層同廣角，@YannicKilcher，已收藏 0 條）
+## Yannic Kilcher（底層同廣角，@YannicKilcher，已收藏 7 條）
 
 - 頻道頁：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.html
 - Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.md
@@ -24,7 +24,13 @@
 
 逐段拆 paper，專講方法企唔企得住。你學 verification 嘅精神，其實同佢拆論文係同一種肌肉。
 
-暫時未收藏影片。
+- [On the Biology of a Large Language Model (Part 1)](https://www.youtube.com/watch?v=mU3g2YPKlsA)（54:04 · 2025-04） — 拆 Anthropic 點用證據追蹤模型內部機制，幫你理解 verification 唔止睇輸出、仲要 proof by evidence。
+- [[GRPO Explained] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://www.youtube.com/watch?v=bAWV_yrqx4w)（1:08:59 · 2025-01） — 深入拆 GRPO 點用可驗證 reward 推 reasoning，連繫到 self-improving loop 點避免越學越偏。
+- [GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models](https://www.youtube.com/watch?v=Bs6eyNQjGpo)（37:06 · 2024-10） — 逐段質疑 benchmark 點證明模型真推理定 pattern matching，係你做 evals 同 verification 設計嘅好教材。
+- [[Video Response] What Cloudflare's code mode misses about MCP and tool calling](https://www.youtube.com/watch?v=0bpYCxv2qhw)（13:19 · 2025-10） — 直接講 MCP 同 tool calling 設計漏咗咩，啱你落地設計 agent 工具介面同 orchestration 時避坑。
+- [[Paper Analysis] On the Theoretical Limitations of Embedding-Based Retrieval (Warning: Rant)](https://www.youtube.com/watch?v=zKohTkN0Fyk)（48:57 · 2025-10） — 質疑 embedding retrieval 嘅理論上限同 benchmark 證據，提醒你設計 agent 記憶檢索時唔好盲信向量搜尋。
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance (Paper Analysis)](https://www.youtube.com/watch?v=hpC4qjWu_aY)（37:49 · 2025-07） — 用實驗證據拆長 context 點解越塞越差，直接幫你做 context 壓縮同 context engineering 嘅取捨判斷。
+- [Titans: Learning to Memorize at Test Time (Paper Analysis)](https://www.youtube.com/watch?v=v67plFw1nMw)（32:31 · 2025-12） — 逐段拆 test-time 長期記憶點寫入同遺忘，正對你 Agent Memory 點設計、邊啲記邊啲唔記嘅主線，仲質疑 novelty claim。
 
 ## ByteByteGo（底層同廣角，@ByteByteGo，已收藏 0 條）
 
