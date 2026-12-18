@@ -1,6 +1,6 @@
 # 飛比學習資源倉庫
 
-YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體都得），共 20 個頻道、41 條已收藏影片。互動版有頻道／打星／想學／唔Like紀錄／喜好條件分頁、搜尋、類別篩選、排序，每條片有移除、錄入、打星、唔Like、想學掣。
+YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體都得），共 20 個頻道、56 條已收藏影片。互動版有頻道／打星／想學／唔Like紀錄／喜好條件分頁、搜尋、類別篩選、排序，每條片有移除、錄入、打星、唔Like、想學掣。
 
 ## 目錄
 
@@ -11,10 +11,10 @@ YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體
 ## 分類索引（先揀分類）
 
 - Agent 信任、身份、evals（4 個頻道、15 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agent-trust-evals.md
-- Agentic coding（4 個頻道、6 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agentic-coding.md
+- Agentic coding（4 個頻道、14 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/agentic-coding.md
 - 平台第一手（4 個頻道、16 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/platforms-first-hand.md
 - Use case 同生意（4 個頻道、0 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/use-cases-business.md
-- 底層同廣角（4 個頻道、4 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/foundations-wide-angle.md
+- 底層同廣角（4 個頻道、11 條片）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/categories/foundations-wide-angle.md
 
 ## 頻道
 
@@ -26,7 +26,7 @@ YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體
 - LangChain Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/3.md
 - Machine Learning Street Talk（Agent 信任、身份、evals，@MachineLearningStreetTalk，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/4.html
 - Machine Learning Street Talk Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/4.md
-- Matt Pocock（Agentic coding，@mattpocockuk，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.html
+- Matt Pocock（Agentic coding，@mattpocockuk，已收藏 8 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.html
 - Matt Pocock Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/5.md
 - IndyDevDan（Agentic coding，@IndyDevDan，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/6.html
 - IndyDevDan Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/6.md
@@ -52,7 +52,7 @@ YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體
 - Olivio Sarikas Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/16.md
 - Dwarkesh Patel（底層同廣角，@dwarkeshpatel，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/17.html
 - Dwarkesh Patel Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/17.md
-- Yannic Kilcher（底層同廣角，@YannicKilcher，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.html
+- Yannic Kilcher（底層同廣角，@YannicKilcher，已收藏 7 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.html
 - Yannic Kilcher Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/18.md
 - ByteByteGo（底層同廣角，@ByteByteGo，已收藏 0 條）：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/19.html
 - ByteByteGo Markdown：https://foodprintcms.github.io/fei-bi-xue-xi-zi-yuan-cang-ku/channels/19.md
@@ -61,6 +61,21 @@ YouTube 學習頻道倉庫（唔限英文，中文頻道都包，繁體同簡體
 
 ## 已收藏影片
 
+- New Skills! v1.2 brings /wait-what, /writing-for-agents, and fixes /grill-me（Matt Pocock）：https://www.youtube.com/watch?v=gaDdrDdczO4
+- New Skills! v1.3 brings /pr, /implement-spec, and /retro（Matt Pocock）：https://www.youtube.com/watch?v=BsJGo1wFTvQ
+- /wayfinder: Nothing is too big to plan anymore（Matt Pocock）：https://www.youtube.com/watch?v=F3lL98Pj90o
+- Don't waste time on specs: /prototype instead（Matt Pocock）：https://www.youtube.com/watch?v=n0VhIVtviC0
+- I stopped using /grill-me for coding. Here’s what I use instead:（Matt Pocock）：https://www.youtube.com/watch?v=6BB6exR8Zd8
+- 9 Things People Get Wrong With My /grill-* skills（Matt Pocock）：https://www.youtube.com/watch?v=UzMNBN6xLLA
+- mattpocock/skills: A complete AI Coding workflow, end-to-end（Matt Pocock）：https://www.youtube.com/watch?v=M6mYodf0dJM
+- Watch me ship a 21,000-line feature with mattpocock/skills（Matt Pocock）：https://www.youtube.com/watch?v=jVBlkOF8sHk
+- On the Biology of a Large Language Model (Part 1)（Yannic Kilcher）：https://www.youtube.com/watch?v=mU3g2YPKlsA
+- [GRPO Explained] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models（Yannic Kilcher）：https://www.youtube.com/watch?v=bAWV_yrqx4w
+- GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models（Yannic Kilcher）：https://www.youtube.com/watch?v=Bs6eyNQjGpo
+- [Video Response] What Cloudflare's code mode misses about MCP and tool calling（Yannic Kilcher）：https://www.youtube.com/watch?v=0bpYCxv2qhw
+- [Paper Analysis] On the Theoretical Limitations of Embedding-Based Retrieval (Warning: Rant)（Yannic Kilcher）：https://www.youtube.com/watch?v=zKohTkN0Fyk
+- Context Rot: How Increasing Input Tokens Impacts LLM Performance (Paper Analysis)（Yannic Kilcher）：https://www.youtube.com/watch?v=hpC4qjWu_aY
+- Titans: Learning to Memorize at Test Time (Paper Analysis)（Yannic Kilcher）：https://www.youtube.com/watch?v=v67plFw1nMw
 - How to build AI agents with memory（Google for Developers）：https://www.youtube.com/watch?v=sMtrelDNxIc
 - Build a Browser Use Agent with ADK and Selenium（Google for Developers）：https://www.youtube.com/watch?v=hPzjkQFV5yI
 - How to secure your AI Agents: A Technical Deep-dive（Google for Developers）：https://www.youtube.com/watch?v=jZXvqEqJT7o
